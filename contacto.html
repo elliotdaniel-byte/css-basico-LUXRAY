@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto LUXRAY</title>
+  <link rel="stylesheet" href="contacto.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-bar">
+      <a class="brand" href="index.html">
+        <img src="IMAGENES/logo.png" alt="Logo LUXRAY" class="brand-logo" width="50" height="50" />
+        <span class="brand-name">LUXRAY</span>
+      </a>
+      <nav class="primary-nav">
+        <ul class="nav-list nav-primary">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="catalogo.html">Catálogo</a></li>
+          <li><a href="contacto.html" class="active">Contáctanos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section section-contact">
+    <div class="container">
+      <h1 class="section-title">Contáctanos</h1>
+      <p class="section-lead">¿Tienes preguntas o quieres más información? Escríbenos y te responderemos pronto.</p>
+
+      <div class="contact-grid">
+        <!-- Formulario -->
+        <form class="contact-form" action="#" method="post">
+          <div class="form-field">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" required />
+          </div>
+
+          <div class="form-field">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="correo" required />
+          </div>
+
+          <div class="form-field">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-outline">Enviar mensaje</button>
+          </div>
+        </form>
+
+        <!-- Información de contacto -->
+        <div class="contact-info">
+          <h2>Información</h2>
+          <p><strong>Dirección:</strong> Santo Domingo, República Dominicana</p>
+          <p><strong>Teléfono:</strong> +1 (809) 555-1234</p>
+          <p><strong>Email:</strong> contacto@luxray.com</p>
+          <img src="IMAGENES/contacto.png" alt="Imagen decorativa contacto" class="contact-image" />
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 LUXRAY Generation</p>
+    </div>
+  </footer>
+</body>
+</html>
